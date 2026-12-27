@@ -12,6 +12,8 @@ import Container from '@components/Container.astro';
 import ImageComponent from '@components/ImageComponent.astro';
 import Button from '@components/Button.astro';
 import ImagePopout from '@components/ImagePopout.astro';
+import Image from 'astro/components/Image.astro';
+import Head from 'thumbnail-overlay.png';
 import MultiCol from '@components/MultiCol.astro';
 import TextBox from '@components/TextBox.astro';
 import thumb from 'thumbnail.png'
@@ -29,6 +31,8 @@ import Stream from 'stream-layout.png'
 import Transition from 'stream-transition.gif'
 
 <Container>
+
+<Image src={thumb} alt="Logo for the 2026 Design Show" style="min-width: 350px; width: 70%; align-self: center;" />
 
 <MultiCol>
     <TextBox w="900px" text="

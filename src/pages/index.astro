@@ -30,6 +30,9 @@ import PersonalWork from "@components/PersonalWork.astro";
     </a>
   </div>
   <nav id="navtop">
+    <div class="navL prevent-select">
+      <Image src={TyWord} alt="My Logo" class="navlogo"/>
+    </div>
     <div class="navR prevent-select">
       <a class="navItm" href="#top">Portfolio</a>
       <a class="navItm" href="/about">About</a>
@@ -171,20 +174,29 @@ body{
 
 nav{
   position: fixed;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
   paint-order: stroke fill;
   border-top: 5px solid var(--color-focus-ring);
   border-bottom: 5px solid var(--color-focus-ring);
   background-color: var(--color-background);
   width: 100%;
   height: 80px;
+  padding-left: 20px;
   z-index: 1000
 }
 
 #navtop { top: -100px; transition: top 0.5s; }
 #navtop.show { top: -5px; }
 
+.navlogo{
+  height: 50px; 
+  width: fit-content;
+}
 .navR{
   height: 100%;
+  width: fit-content;
   display: flex;
   justify-content: flex-end;
   align-items: center;
@@ -494,6 +506,9 @@ nav{
     }
     nav{
       height: 50px;
+    }
+    .navlogo{
+      height: 30px;
     }
     .navItm{
       font-size: 18px;

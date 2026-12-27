@@ -2,6 +2,7 @@
 import Container from "@components/Container.astro";
 import Layout from "@layouts/Layout.astro";
 import TyLogo from "@assets/images/experienceIMG.JPG";
+import TyWord from "@assets/images/TBDesigned.svg";
 import TyNorm from "@assets/images/tyNorm-bg.png";
 import TyRoom from "@assets/images/roomPhoto.jpg";
 import BobRoss from "@assets/images/bobRoss.jpg";
@@ -24,6 +25,9 @@ import ImagePopout from '@components/ImagePopout.astro';
 
 <Layout title="About">
   <nav>
+    <div class="navL prevent-select">
+      <Image src={TyWord} alt="My Logo" class="navlogo"/>
+    </div>
     <div class="navR">
       <a class="navItm" href="/">Portfolio</a>
       <a class="navItm" href="/about">About</a>
@@ -152,18 +156,28 @@ import ImagePopout from '@components/ImagePopout.astro';
 
   nav{
   position: sticky;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
   top: 0px;
   paint-order: stroke fill;
   border-bottom: 5px solid var(--color-focus-ring);
   background-color: var(--color-background);
   width: 100%;
   height: 8vh;
+  padding-left: 20px;
   z-index: 100;
+}
+
+.navlogo{
+  height: 50px; 
+  width: fit-content;
 }
 
 .navR{
   height: 100%;
   display: flex;
+  width: fit-content;
   justify-content: flex-end;
   align-items: center;
   margin-right: 20px;
@@ -342,6 +356,9 @@ import ImagePopout from '@components/ImagePopout.astro';
   @media (max-width: 800px) {
     nav{
       height: 50px;
+    }
+    .navlogo{
+      height: 30px;
     }
     .navItm{
       font-size: 18px;

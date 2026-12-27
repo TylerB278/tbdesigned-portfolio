@@ -4,13 +4,15 @@ projectType: Social Media & Branding
 class: redmaster social brand ecommerce
 thumbnail: thumbnail.png
 thumb2: thumbnail-overlay.png
-order: 20
+order: 29
 ---
 
 {/* using components in an MDX file */}
 import Container from '@components/Container.astro';
 import ImageComponent from '@components/ImageComponent.astro';
 import ImagePopout from '@components/ImagePopout.astro';
+import Image from 'astro/components/Image.astro';
+import Head from 'thumbnail-overlay.png';
 import TextBox from '@components/TextBox.astro';
 import MultiCol from '@components/MultiCol.astro';
 import thumb from 'thumbnail.png'
@@ -27,6 +29,8 @@ import lootsL from 'streamloots-legend.png'
 import lootsBox from 'streamloots-box.png'
 
 <Container>
+
+<Image src={thumb} alt="" style="min-width: 350px; width: 70%; align-self: center;" />
 
 <MultiCol mw="1200px">
     <TextBox w="800px" text="I have worked with the streamer Redmaster on multiple occasions to create more of a brand identity for him and help him promote himself to new audiences! Redmaster streams on the platform Twitch on a regular basis to his viewers and wanted a way to be able to promote himself to those regular viewers and give back to them for an incentive. This was done through Twitch's subscriber bade system and the Streamloots campaign." />

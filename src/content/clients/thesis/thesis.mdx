@@ -10,6 +10,8 @@ order: 15
 import Container from '@components/Container.astro';
 import ImageComponent from '@components/ImageComponent.astro';
 import ImagePopout from '@components/ImagePopout.astro';
+import Image from 'astro/components/Image.astro';
+import Head from 'thumbnail-overlay.png';
 import TextBox from '@components/TextBox.astro';
 import MultiCol from '@components/MultiCol.astro';
 
@@ -95,6 +97,8 @@ import showSwag from 'showSwag.JPG';
 import ProcessBook from 'processBook.pdf';
 
 <Container>
+
+<Image src={ThesisThumb} alt="" style="min-width: 350px; width: 70%; align-self: center;" />
 
 <MultiCol mw="800px">
   <TextBox w="750px" text="

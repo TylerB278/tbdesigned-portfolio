@@ -10,10 +10,12 @@ order: 5
 import Container from '@components/Container.astro';
 import ImageComponent from '@components/ImageComponent.astro';
 import ImagePopout from '@components/ImagePopout.astro';
+import Image from 'astro/components/Image.astro';
 import TextBox from '@components/TextBox.astro';
 import MultiCol from '@components/MultiCol.astro';
 
 import Thumb from 'thumbnail-new.png';
+import Head from 'thumbnail-overlay.png';
 import Hover from 'hoverExample.png';
 import Logo from 'showLogo.png';
 import Projects from 'homeProjects.png';
@@ -38,6 +40,8 @@ import SH from 'homepageScreenshot.png';
 import SPer from 'personScreenshot.png';
 
 <Container>
+
+<Image src={LogoL} alt="Logo for the 2026 Design Show" style="min-width: 350px; width: 70%; align-self: center;" />
 
 <MultiCol mw="800px">
   <TextBox w="750px" head="What is the Design Show?" text="

@@ -4,12 +4,14 @@ projectType: Social Media
 class: chv social
 thumbnail: thumbnail.png
 thumb2: thumbnail-overlay.png
-order: 10
+order: 20
 ---
 
 import Container from '@components/Container.astro';
 import ImageComponent from '@components/ImageComponent.astro';
 import ImagePopout from '@components/ImagePopout.astro';
+import Image from 'astro/components/Image.astro';
+import Head from 'thumbnail-overlay.png';
 import TextBox from '@components/TextBox.astro'
 import MultiCol from '@components/MultiCol.astro';
 import S11PR from 's11-fullPR.png';
@@ -27,6 +29,8 @@ import S13EP from 's13-photos.png';
 import thumb from 'thumbnail.png';
 
 <Container>
+
+<Image src={S13EP} alt="" style="min-width: 350px; width: 70%; align-self: center;" />
 
 <MultiCol>
         <TextBox w="1000px" text="

@@ -11,6 +11,8 @@ order: 20
 import Container from '@components/Container.astro';
 import ImageComponent from '@components/ImageComponent.astro';
 import ImagePopout from '@components/ImagePopout.astro';
+import Image from 'astro/components/Image.astro';
+import Head from 'thumbnail-overlay.png';
 import TextBox from '@components/TextBox.astro';
 import MultiCol from '@components/MultiCol.astro';
 import thumb from 'thumbnail.png';
@@ -27,6 +29,8 @@ import etalus from 'etalusDesign.png';
 import lareina from 'lareinaDesign.png';
 
 <Container>
+
+<Image src={backs} alt="" style="min-width: 350px; width: 70%; align-self: center;" />
 
 <MultiCol mw="1200px">
     <TextBox w="800px" text="Taking my experience designing for niche indie video game Rivals of Aether 2, I took it upon myself to create designs for t-shirts of the 
